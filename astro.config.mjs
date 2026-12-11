@@ -33,6 +33,7 @@ function getSlug(url) {
 
 export default defineConfig({
   site: 'https://www.naboshassignment.help',
+  trailingSlash: 'always',
   integrations: [
     sitemap({
       serialize(item) {
